@@ -1,0 +1,1067 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Efrén Noguera | Abogado · Asesoría y Asistencia Legal en Caracas</title>
+    <meta name="description" content="Seguridad jurídica con criterio y trayectoria. Saneamiento legal inmobiliario, derecho civil y mercantil, sucesoral, familia, defensa penal y trámites para venezolanos en el exterior.">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Cinzel & Playfair Display (Encabezados ejecutivos) + Plus Jakarta Sans & Inter (Lectura limpia) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome para iconografía sobria -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Configuración de Paleta Ejecutiva Azul Marino Profundo & Dorado Metálico -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            950: '#040b16',
+                            900: '#071324',
+                            800: '#0d1f3a',
+                            700: '#163056',
+                        },
+                        gold: {
+                            300: '#f3e1b0',
+                            400: '#e5c985',
+                            500: '#c9a45c',
+                            600: '#a6823c',
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', '"Cinzel"', 'Georgia', 'serif'],
+                        cinzel: ['"Cinzel"', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', '"Inter"', 'system-ui', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #f8fafc;
+            color: #1e293b;
+        }
+        /* Texto con degradado dorado metálico */
+        .gold-gradient-text {
+            background: linear-gradient(135deg, #f3e1b0 0%, #e5c985 35%, #c9a45c 70%, #9e7b36 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        /* Medallón dorado metálico circular para iconos de áreas */
+        .gold-medal {
+            background: radial-gradient(circle at 30% 30%, #f3e1b0 0%, #d4b06a 45%, #9e7b36 100%);
+            box-shadow: 0 4px 15px rgba(201, 164, 92, 0.35), inset 0 1px 2px rgba(255, 255, 255, 0.6);
+        }
+        /* Fondo Hero con líneas geométricas finas doradas inspiradas en el flyer */
+        .hero-geometric-bg {
+            background-color: #071324;
+            background-image: 
+                radial-gradient(circle at 75% 25%, rgba(201, 164, 92, 0.14) 0%, transparent 50%),
+                radial-gradient(circle at 20% 80%, rgba(13, 31, 58, 0.9) 0%, transparent 60%);
+        }
+        .gold-card-border {
+            border: 1px solid rgba(201, 164, 92, 0.35);
+            box-shadow: 0 15px 35px -12px rgba(4, 11, 22, 0.6);
+        }
+        /* Animación suave al hacer scroll */
+        .reveal {
+            opacity: 0;
+            transform: translateY(22px);
+            transition: all 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="font-sans antialiased selection:bg-gold-500 selection:text-navy-950">
+
+    <!-- Definiciones SVG globales reutilizables para el degradado metálico biselado del logotipo -->
+    <svg width="0" height="0" class="hidden" aria-hidden="true">
+        <defs>
+            <linearGradient id="enGoldBevel" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#f7e7bc"/>
+                <stop offset="30%" stop-color="#e5c985"/>
+                <stop offset="65%" stop-color="#c9a45c"/>
+                <stop offset="100%" stop-color="#8c6928"/>
+            </linearGradient>
+            <linearGradient id="enGoldSubtle" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#e5c985"/>
+                <stop offset="100%" stop-color="#a6823c"/>
+            </linearGradient>
+            <filter id="enShadow" x="-15%" y="-15%" width="130%" height="130%">
+                <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#02060d" flood-opacity="0.75"/>
+            </filter>
+        </defs>
+    </svg>
+
+    <!-- =====================================================================
+         1. BARRA DE NAVEGACIÓN SUPERIOR FIJA (NAVBAR)
+    ====================================================================== -->
+    <header id="navbar" class="fixed top-0 left-0 right-0 z-50 bg-navy-900/95 backdrop-blur-md border-b border-gold-500/25 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                
+                <!-- Logotipo Compacto EN + Rosa de los Vientos -->
+                <a href="#inicio" class="flex items-center space-x-3.5 group focus:outline-none">
+                    <div class="relative w-12 h-12 flex items-center justify-center shrink-0">
+                        <!-- Soporte opcional si el usuario coloca logo-en.png; si no existe, muestra el SVG vectorial nativo -->
+                        <img src="logo-en.png" alt="Logo Efrén Noguera Abogado" class="hidden w-full h-full object-contain" onload="this.classList.remove('hidden'); this.nextElementSibling.classList.add('hidden');" onerror="this.remove();">
+                        <svg viewBox="0 0 120 120" class="w-full h-full overflow-visible">
+                            <!-- Anillos náuticos -->
+                            <circle cx="60" cy="60" r="52" fill="none" stroke="#c9a45c" stroke-width="0.9" stroke-opacity="0.35"/>
+                            <circle cx="60" cy="60" r="42" fill="none" stroke="#c9a45c" stroke-width="0.8" stroke-opacity="0.25" stroke-dasharray="2 2"/>
+                            <!-- Rosa de los vientos 8 puntas -->
+                            <polygon points="60,4 65,54 116,60 65,66 60,116 55,66 4,60 55,54" fill="#c9a45c" fill-opacity="0.24"/>
+                            <polygon points="22,22 60,55 98,22 65,60 98,98 60,65 22,98 55,60" fill="#c9a45c" fill-opacity="0.16"/>
+                            <!-- Iniciales EN entrelazadas/juntas estilo serif biselado -->
+                            <g filter="url(#enShadow)">
+                                <text x="60" y="75" text-anchor="middle" font-family="'Cinzel', 'Playfair Display', serif" font-weight="700" font-size="48" fill="url(#enGoldBevel)" letter-spacing="-3">EN</text>
+                            </g>
+                        </svg>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="font-cinzel text-base sm:text-lg font-bold tracking-wider gold-gradient-text leading-none">
+                            EFRÉN NOGUERA
+                        </span>
+                        <span class="font-cinzel text-[10px] sm:text-[11px] tracking-[0.32em] text-gold-400/90 uppercase mt-1 font-semibold">
+                            ABOGADO
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Menú Escritorio -->
+                <nav class="hidden lg:flex items-center space-x-7">
+                    <a href="#inicio" class="text-sm font-medium text-slate-200 hover:text-gold-400 transition-colors">Inicio</a>
+                    <a href="#areas" class="text-sm font-medium text-slate-200 hover:text-gold-400 transition-colors">Áreas de Práctica</a>
+                    <a href="#trayectoria" class="text-sm font-medium text-slate-200 hover:text-gold-400 transition-colors">Trayectoria y Criterio</a>
+                    <a href="#modalidad" class="text-sm font-medium text-slate-200 hover:text-gold-400 transition-colors">Modalidad de Atención</a>
+                    <a href="#contacto" class="text-sm font-medium text-slate-200 hover:text-gold-400 transition-colors">Contacto</a>
+                </nav>
+
+                <!-- Botón CTA Escritorio -->
+                <div class="hidden md:flex items-center">
+                    <a href="#contacto" class="inline-flex items-center px-5 py-2.5 rounded-lg text-sm font-bold bg-gradient-to-r from-gold-400 via-gold-500 to-gold-600 text-navy-950 hover:brightness-110 transition-all shadow-lg shadow-gold-500/20">
+                        <i class="fa-solid fa-scale-balanced mr-2"></i>
+                        Agendar Consulta
+                    </a>
+                </div>
+
+                <!-- Botón Hamburguesa Móvil -->
+                <button id="mobile-menu-btn" aria-label="Abrir menú" class="lg:hidden p-2.5 rounded-lg text-gold-400 hover:bg-navy-800 focus:outline-none">
+                    <i class="fa-solid fa-bars text-xl" id="menu-icon"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Menú Desplegable Móvil -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-navy-900 border-t border-gold-500/20 px-4 pt-3 pb-6 space-y-2 shadow-2xl">
+            <a href="#inicio" class="mobile-link block px-3 py-2.5 rounded-lg text-base font-medium text-slate-200 hover:bg-navy-800 hover:text-gold-400">Inicio</a>
+            <a href="#areas" class="mobile-link block px-3 py-2.5 rounded-lg text-base font-medium text-slate-200 hover:bg-navy-800 hover:text-gold-400">Áreas de Práctica</a>
+            <a href="#trayectoria" class="mobile-link block px-3 py-2.5 rounded-lg text-base font-medium text-slate-200 hover:bg-navy-800 hover:text-gold-400">Trayectoria y Criterio</a>
+            <a href="#modalidad" class="mobile-link block px-3 py-2.5 rounded-lg text-base font-medium text-slate-200 hover:bg-navy-800 hover:text-gold-400">Modalidad de Atención</a>
+            <a href="#contacto" class="mobile-link block px-3 py-2.5 rounded-lg text-base font-medium text-slate-200 hover:bg-navy-800 hover:text-gold-400">Contacto</a>
+            <div class="pt-3">
+                <a href="#contacto" class="mobile-link flex items-center justify-center w-full px-4 py-3 rounded-lg text-base font-bold bg-gradient-to-r from-gold-400 to-gold-500 text-navy-950">
+                    Agendar Consulta
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- =====================================================================
+         2. HERO SECTION (EMBLEMA EN + LÍNEAS DORADAS + INTERFAZ DE CONSULTA)
+    ====================================================================== -->
+    <section id="inicio" class="hero-geometric-bg relative pt-28 pb-20 lg:pt-36 lg:pb-28 overflow-hidden text-white">
+        
+        <!-- Líneas geométricas doradas finas decorativas (inspiradas en el flyer corporativo) -->
+        <svg class="absolute inset-0 w-full h-full pointer-events-none opacity-35" viewBox="0 0 1440 800" preserveAspectRatio="none" aria-hidden="true">
+            <line x1="-100" y1="180" x2="520" y2="-50" stroke="#c9a45c" stroke-width="1"/>
+            <line x1="1540" y1="140" x2="960" y2="-60" stroke="#c9a45c" stroke-width="1"/>
+            <line x1="-80" y1="680" x2="460" y2="850" stroke="#c9a45c" stroke-width="0.9"/>
+            <line x1="1520" y1="620" x2="1040" y2="850" stroke="#c9a45c" stroke-width="0.9"/>
+            <polygon points="720,40 1380,400 720,760 60,400" fill="none" stroke="#c9a45c" stroke-width="0.5" stroke-opacity="0.35"/>
+        </svg>
+
+        <!-- Imagen de textura arquitectónica jurídica muy sutil de fondo -->
+        <div class="absolute inset-0 opacity-10 mix-blend-luminosity pointer-events-none">
+            <img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=1800&q=80" 
+                 alt="Arquitectura jurídica clásica" 
+                 class="w-full h-full object-cover">
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+                
+                <!-- Columna Izquierda: Emblema Protagonista EN + Propuesta de Valor -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    
+                    <!-- Emblema Completo del Logo (EN + Rosa de los vientos con puntos cardinales + EFRÉN NOGUERA ABOGADO) -->
+                    <div class="flex flex-col items-center lg:items-start">
+                        <div class="w-64 sm:w-72 mb-2">
+                            <!-- Soporte opcional si el usuario coloca logo-en.png -->
+                            <img src="logo-en.png" alt="Efrén Noguera Abogado" class="hidden w-full h-auto rounded-xl border border-gold-500/30 shadow-xl" onload="this.classList.remove('hidden'); this.nextElementSibling.classList.add('hidden');" onerror="this.remove();">
+                            
+                            <!-- SVG de altísima fidelidad del emblema enviado por el usuario -->
+                            <svg viewBox="0 0 360 225" class="w-full h-auto drop-shadow-2xl">
+                                <!-- Círculos de la rosa de los vientos -->
+                                <circle cx="180" cy="84" r="66" fill="none" stroke="#c9a45c" stroke-width="0.9" stroke-opacity="0.32"/>
+                                <circle cx="180" cy="84" r="54" fill="none" stroke="#c9a45c" stroke-width="1.2" stroke-opacity="0.28"/>
+                                <circle cx="180" cy="84" r="46" fill="none" stroke="#c9a45c" stroke-width="0.6" stroke-opacity="0.25" stroke-dasharray="2 3"/>
+                                
+                                <!-- Puntas cardinales principales (N, S, E, W) -->
+                                <polygon points="180,14 186,77 250,84 186,91 180,154 174,91 110,84 174,77" fill="#c9a45c" fill-opacity="0.24"/>
+                                <!-- Puntas intercardinales (NE, SE, SW, NW) -->
+                                <polygon points="134,38 180,79 226,38 185,84 226,130 180,89 134,130 175,84" fill="#c9a45c" fill-opacity="0.16"/>
+                                
+                                <!-- Puntos Cardinales Tipográficos -->
+                                <text x="180" y="11" text-anchor="middle" font-family="'Cinzel', serif" font-size="10" font-weight="600" fill="#c9a45c" fill-opacity="0.75">N</text>
+                                <text x="180" y="166" text-anchor="middle" font-family="'Cinzel', serif" font-size="10" font-weight="600" fill="#c9a45c" fill-opacity="0.75">S</text>
+                                <text x="261" y="88" text-anchor="middle" font-family="'Cinzel', serif" font-size="10" font-weight="600" fill="#c9a45c" fill-opacity="0.75">E</text>
+                                <text x="98" y="88" text-anchor="middle" font-family="'Cinzel', serif" font-size="10" font-weight="600" fill="#c9a45c" fill-opacity="0.75">W</text>
+                                <text x="233" y="34" text-anchor="middle" font-family="'Cinzel', serif" font-size="7" fill="#c9a45c" fill-opacity="0.55">NE</text>
+                                <text x="233" y="142" text-anchor="middle" font-family="'Cinzel', serif" font-size="7" fill="#c9a45c" fill-opacity="0.55">SE</text>
+                                <text x="127" y="142" text-anchor="middle" font-family="'Cinzel', serif" font-size="7" fill="#c9a45c" fill-opacity="0.55">SW</text>
+                                <text x="127" y="34" text-anchor="middle" font-family="'Cinzel', serif" font-size="7" fill="#c9a45c" fill-opacity="0.55">NW</text>
+
+                                <!-- Iniciales EN entrelazadas/juntas con biselado metálico -->
+                                <g filter="url(#enShadow)">
+                                    <text x="180" y="112" text-anchor="middle" font-family="'Cinzel', 'Playfair Display', serif" font-weight="700" font-size="82" fill="url(#enGoldBevel)" letter-spacing="-5">EN</text>
+                                </g>
+
+                                <!-- Nombre y Título debajo del monograma -->
+                                <text x="180" y="191" text-anchor="middle" font-family="'Cinzel', 'Playfair Display', serif" font-weight="600" font-size="22" fill="url(#enGoldSubtle)" letter-spacing="2.5">EFRÉN NOGUERA</text>
+                                <text x="180" y="213" text-anchor="middle" font-family="'Cinzel', serif" font-weight="600" font-size="13" fill="#c9a45c" letter-spacing="4.5">ABOGADO</text>
+                            </svg>
+                        </div>
+                    </div>
+
+                    <div class="inline-flex items-center px-3.5 py-1.5 rounded-full bg-navy-800/90 border border-gold-500/35 text-gold-400 text-xs sm:text-sm font-medium">
+                        <i class="fa-solid fa-location-dot mr-2 text-gold-500"></i>
+                        Caracas, Venezuela · Asesoría y Asistencia Legal Integral
+                    </div>
+
+                    <h1 class="font-serif text-3xl sm:text-5xl lg:text-[3.25rem] font-bold leading-tight text-white">
+                        Seguridad jurídica con <span class="gold-gradient-text italic">criterio y trayectoria</span>
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl mx-auto lg:mx-0">
+                        Asesoría y asistencia legal presencial en Caracas y virtual para venezolanos en cualquier lugar del mundo. Soluciones jurídicas preventivas y procesales con trato directo, ética profesional y respaldo institucional.
+                    </p>
+
+                    <!-- Botones de Acción -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                        <a href="https://wa.me/584262048018?text=Hola%20Dr.%20Efr%C3%A9n%20Noguera%2C%20me%20gustar%C3%ADa%20solicitar%20una%20consulta%20legal." 
+                           target="_blank" rel="noopener noreferrer"
+                           class="w-full sm:w-auto inline-flex items-center justify-center px-7 py-4 rounded-xl text-base font-bold bg-gradient-to-r from-gold-400 via-gold-500 to-gold-600 text-navy-950 hover:brightness-110 transition-all shadow-lg shadow-gold-500/25">
+                            <i class="fa-brands fa-whatsapp text-xl mr-2.5"></i>
+                            Solicitar Consulta por WhatsApp
+                        </a>
+                        <a href="#areas" 
+                           class="w-full sm:w-auto inline-flex items-center justify-center px-7 py-4 rounded-xl text-base font-medium border border-gold-500/50 text-white hover:bg-navy-800 hover:border-gold-400 transition-all">
+                            Explorar Servicios
+                            <i class="fa-solid fa-arrow-down ml-2.5 text-gold-400 text-sm"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Columna Derecha: Tarjeta Visual de Interfaz de Consulta + Fotografía Jurídica Sobria -->
+                <div class="lg:col-span-5">
+                    <div class="relative max-w-md mx-auto">
+                        <!-- Marco dorado decorativo -->
+                        <div class="absolute -inset-2.5 rounded-3xl border border-gold-500/30 translate-x-2 translate-y-2 pointer-events-none"></div>
+
+                        <div class="relative rounded-2xl overflow-hidden bg-navy-800/95 gold-card-border backdrop-blur-md">
+                            <!-- Cabecera con fotografía genérica jurídica sobria (firma de documento / pluma estilográfica) -->
+                            <div class="relative h-48 overflow-hidden">
+                                <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=900&q=80" 
+                                     alt="Firma de contrato y asesoría jurídica profesional" 
+                                     class="w-full h-full object-cover object-center">
+                                <div class="absolute inset-0 bg-gradient-to-t from-navy-900 via-navy-900/60 to-transparent"></div>
+                                <div class="absolute bottom-3 left-5 right-5 flex items-center justify-between">
+                                    <div>
+                                        <p class="font-cinzel text-sm font-bold text-gold-400 tracking-wider">EFRÉN NOGUERA</p>
+                                        <p class="text-xs text-slate-300">Asesoría Jurídica · Caracas</p>
+                                    </div>
+                                    <span class="inline-flex items-center px-2.5 py-1 rounded-full text-[11px] font-medium bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">
+                                        <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 mr-1.5 animate-pulse"></span>
+                                        Atención Activa
+                                    </span>
+                                </div>
+                            </div>
+
+                            <!-- Simulación elegante de interfaz de consulta (inspirada en el flyer) -->
+                            <div class="p-5 sm:p-6 space-y-3.5 bg-navy-900/90">
+                                <!-- Mensaje cliente -->
+                                <div class="flex justify-end">
+                                    <div class="bg-navy-800 border border-slate-700/80 text-slate-200 text-xs sm:text-sm rounded-2xl rounded-tr-sm px-4 py-3 max-w-[85%] shadow">
+                                        ¡Hola! ¿Cómo puedo agendar una consulta para revisar la documentación de un inmueble?
+                                    </div>
+                                </div>
+
+                                <!-- Respuesta despacho -->
+                                <div class="flex justify-start">
+                                    <div class="bg-gradient-to-r from-gold-400 via-gold-500 to-gold-600 text-navy-950 font-medium text-xs sm:text-sm rounded-2xl rounded-tl-sm px-4 py-3 max-w-[88%] shadow-md">
+                                        ¡Hola! Con gusto. Podemos coordinar una cita presencial en Caracas o virtual para evaluar los recaudos y darte un diagnóstico preciso.
+                                    </div>
+                                </div>
+
+                                <!-- Confirmación -->
+                                <div class="flex justify-end">
+                                    <div class="bg-navy-800 border border-slate-700/80 text-slate-200 text-xs sm:text-sm rounded-2xl rounded-tr-sm px-4 py-2.5 max-w-[80%] shadow">
+                                        Excelente, ¡muchas gracias!
+                                    </div>
+                                </div>
+
+                                <!-- Barra inferior de contacto rápido -->
+                                <div class="pt-3 mt-2 border-t border-gold-500/20 flex items-center justify-between text-xs">
+                                    <span class="text-slate-400">Canal directo:</span>
+                                    <a href="https://wa.me/584262048018" target="_blank" rel="noopener noreferrer" class="font-bold text-gold-400 hover:text-gold-300 flex items-center">
+                                        <i class="fa-brands fa-whatsapp mr-1.5 text-emerald-400 text-sm"></i>
+                                        +58 426-2048018
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         3. ÁREAS DE PRÁCTICA (5 ESPECIALIDADES CON MEDALLONES DORADOS)
+    ====================================================================== -->
+    <section id="areas" class="py-20 lg:py-28 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Encabezado de Sección -->
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                <span class="text-xs font-bold tracking-[0.28em] text-gold-600 uppercase">Asesoría y Asistencia Legal</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-900 mt-2">
+                    Áreas de Práctica Profesional
+                </h2>
+                <div class="w-20 h-1 bg-gold-500 mx-auto my-5 rounded-full"></div>
+                <p class="text-slate-600 text-base sm:text-lg">
+                    Atención especializada orientada a blindar cada operación patrimonial, familiar, mercantil o procesal con rigor técnico.
+                </p>
+            </div>
+
+            <!-- Grid de 5 Áreas de Práctica -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+
+                <!-- 1. Saneamiento Legal Inmobiliario y Arrendamiento (Destacada) -->
+                <div class="reveal lg:col-span-2 bg-navy-900 text-white rounded-2xl p-8 sm:p-9 shadow-xl border-2 border-gold-500/80 flex flex-col justify-between relative overflow-hidden">
+                    <div class="relative z-10">
+                        <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
+                            <div class="w-14 h-14 rounded-full gold-medal flex items-center justify-center text-navy-950 text-2xl shrink-0">
+                                <i class="fa-solid fa-house-chimney-crack"></i>
+                            </div>
+                            <span class="px-3.5 py-1 rounded-full text-xs font-bold bg-gold-500/20 border border-gold-500/50 text-gold-300 uppercase tracking-wider">
+                                Área Principal · Patrimonio
+                            </span>
+                        </div>
+
+                        <h3 class="font-serif text-2xl sm:text-3xl font-bold text-white mb-3">
+                            Saneamiento Legal Inmobiliario y Arrendamiento
+                        </h3>
+                        <p class="text-slate-300 text-sm sm:text-base leading-relaxed mb-6">
+                            Regularización integral de inmuebles antes de comprar, vender o arrendar. Auditamos la cadena titulativa para evitar devoluciones en registros, multas o vicios ocultos.
+                        </p>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm text-slate-200 mb-8">
+                            <div class="flex items-start">
+                                <i class="fa-solid fa-check text-gold-400 mt-1 mr-2.5"></i>
+                                <span>Sucesiones no reportadas y solvencias sucesorales</span>
+                            </div>
+                            <div class="flex items-start">
+                                <i class="fa-solid fa-check text-gold-400 mt-1 mr-2.5"></i>
+                                <span>Liberación de hipotecas y gravámenes</span>
+                            </div>
+                            <div class="flex items-start">
+                                <i class="fa-solid fa-check text-gold-400 mt-1 mr-2.5"></i>
+                                <span>Títulos supletorios y rectificación de áreas</span>
+                            </div>
+                            <div class="flex items-start">
+                                <i class="fa-solid fa-check text-gold-400 mt-1 mr-2.5"></i>
+                                <span>Compra-venta y contratos de arrendamiento blindados</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="relative z-10">
+                        <a href="#contacto" onclick="seleccionarServicio('Saneamiento Legal Inmobiliario y Arrendamiento')"
+                           class="inline-flex items-center justify-center w-full sm:w-auto px-6 py-3.5 rounded-xl bg-gradient-to-r from-gold-400 to-gold-500 text-navy-950 font-bold text-sm hover:brightness-110 transition-all">
+                            Evaluar documentación de inmueble
+                            <i class="fa-solid fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 2. Derecho Civil y Mercantil -->
+                <div class="reveal bg-white rounded-2xl p-8 shadow-md border border-slate-200 hover:border-gold-500/70 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-full gold-medal flex items-center justify-center text-navy-950 text-2xl mb-6">
+                            <i class="fa-solid fa-scale-balanced"></i>
+                        </div>
+                        <h3 class="font-serif text-xl sm:text-2xl font-bold text-navy-900 mb-3">
+                            Derecho Civil y Mercantil
+                        </h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-5">
+                            Respaldo jurídico preventivo para operaciones comerciales, sociedades mercantiles y relaciones contractuales entre particulares y empresas.
+                        </p>
+                        <ul class="space-y-2 text-sm text-slate-700 mb-7">
+                            <li class="flex items-start">
+                                <i class="fa-solid fa-check text-gold-600 mt-1 mr-2"></i>
+                                <span>Redacción y revisión de contratos</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fa-solid fa-check text-gold-600 mt-1 mr-2"></i>
+                                <span>Constitución y actualización de empresas</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fa-solid fa-check text-gold-600 mt-1 mr-2"></i>
+                                <span>Cobros extrajudiciales y litigios civiles/mercantiles</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <a href="#contacto" onclick="seleccionarServicio('Derecho Civil y Mercantil')"
+                       class="inline-flex items-center justify-center w-full py-3 px-4 rounded-xl border border-navy-900 text-navy-900 font-semibold text-sm hover:bg-navy-900 hover:text-gold-400 transition-colors">
+                        Consultar área civil / mercantil
+                        <i class="fa-solid fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+
+                <!-- 3. Derecho Sucesoral, Familia y Menores -->
+                <div class="reveal bg-white rounded-2xl p-8 shadow-md border border-slate-200 hover:border-gold-500/70 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-full gold-medal flex items-center justify-center text-navy-950 text-2xl mb-6">
+                            <i class="fa-solid fa-people-roof"></i>
+                        </div>
+                        <h3 class="font-serif text-xl sm:text-2xl font-bold text-navy-900 mb-3">
+                            Derecho Sucesoral, Familia y Menores
+                        </h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-5">
+                            Gestión discreta y ordenada de procesos familiares, herencias y trámites de protección integral de niños, niñas y adolescentes.
+                        </p>
+                        <ul class="space-y-2 text-sm text-slate-700 mb-7">
+                            <li class="flex items-start">
+                                <i class="fa-solid fa-check text-gold-600 mt-1 mr-2"></i>
+                                <span>Declaraciones sucesorales y particiones</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fa-solid fa-check text-gold-600 mt-1 mr-2"></i>
+                                <span>Divorcios de mutuo acuerdo y contenciosos</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fa-solid fa-check text-gold-600 mt-1 mr-2"></i>
+                                <span>Autorizaciones de viaje para menores (LOPNNA)</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <a href="#contacto" onclick="seleccionarServicio('Derecho Sucesoral, Familia y Menores')"
+                       class="inline-flex items-center justify-center w-full py-3 px-4 rounded-xl border border-navy-900 text-navy-900 font-semibold text-sm hover:bg-navy-900 hover:text-gold-400 transition-colors">
+                        Consultar sucesiones o familia
+                        <i class="fa-solid fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+
+                <!-- 4. Defensa Penal, Penal Militar y Prevención de Fraudes -->
+                <div class="reveal bg-white rounded-2xl p-8 shadow-md border border-slate-200 hover:border-gold-500/70 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-full gold-medal flex items-center justify-center text-navy-950 text-2xl mb-6">
+                            <i class="fa-solid fa-shield-halved"></i>
+                        </div>
+                        <h3 class="font-serif text-xl sm:text-2xl font-bold text-navy-900 mb-3">
+                            Defensa Penal, Penal Militar y Prevención de Fraudes
+                        </h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-5">
+                            Defensa técnica estratégica con experiencia judicial comprobada y auditoría corporativa contra irregularidades internas.
+                        </p>
+                        <ul class="space-y-2 text-sm text-slate-700 mb-7">
+                            <li class="flex items-start">
+                                <i class="fa-solid fa-check text-gold-600 mt-1 mr-2"></i>
+                                <span>Representación penal ordinaria y penal militar</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fa-solid fa-check text-gold-600 mt-1 mr-2"></i>
+                                <span>Investigaciones corporativas internas y fraudes</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fa-solid fa-check text-gold-600 mt-1 mr-2"></i>
+                                <span>Asistencia inmediata en contingencias penales</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <a href="#contacto" onclick="seleccionarServicio('Defensa Penal, Penal Militar y Prevención de Fraudes')"
+                       class="inline-flex items-center justify-center w-full py-3 px-4 rounded-xl border border-navy-900 text-navy-900 font-semibold text-sm hover:bg-navy-900 hover:text-gold-400 transition-colors">
+                        Solicitar asistencia técnica
+                        <i class="fa-solid fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+
+                <!-- 5. Poderes, Apostillas y Trámites para Venezolanos en el Exterior -->
+                <div class="reveal bg-white rounded-2xl p-8 shadow-md border border-slate-200 hover:border-gold-500/70 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-full gold-medal flex items-center justify-center text-navy-950 text-2xl mb-6">
+                            <i class="fa-solid fa-earth-americas"></i>
+                        </div>
+                        <h3 class="font-serif text-xl sm:text-2xl font-bold text-navy-900 mb-3">
+                            Poderes, Apostillas y Trámites para Venezolanos en el Exterior
+                        </h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-5">
+                            Representación confiable en Caracas para ciudadanos fuera del país que requieren administrar bienes o gestionar documentos a distancia.
+                        </p>
+                        <ul class="space-y-2 text-sm text-slate-700 mb-7">
+                            <li class="flex items-start">
+                                <i class="fa-solid fa-check text-gold-600 mt-1 mr-2"></i>
+                                <span>Redacción de poderes generales y especiales</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fa-solid fa-check text-gold-600 mt-1 mr-2"></i>
+                                <span>Legalizaciones y gestión de apostillas</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fa-solid fa-check text-gold-600 mt-1 mr-2"></i>
+                                <span>Gestión integral a distancia con reporte paso a paso</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <a href="#contacto" onclick="seleccionarServicio('Poderes, Apostillas y Trámites para Venezolanos en el Exterior')"
+                       class="inline-flex items-center justify-center w-full py-3 px-4 rounded-xl border border-navy-900 text-navy-900 font-semibold text-sm hover:bg-navy-900 hover:text-gold-400 transition-colors">
+                        Gestionar trámite a distancia
+                        <i class="fa-solid fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         4. TRAYECTORIA Y DIFERENCIADOR ("POR QUÉ CONFIAR SU CASO")
+    ====================================================================== -->
+    <section id="trayectoria" class="py-20 lg:py-28 bg-white border-y border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Columna Visual: Fotografía Genérica de Biblioteca Jurídica / Mazo / Libros Legales -->
+                <div class="lg:col-span-5 reveal">
+                    <div class="relative rounded-2xl overflow-hidden shadow-2xl border border-slate-200 bg-navy-900 aspect-[4/5]">
+                        <img src="https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&w=900&q=80" 
+                             alt="Biblioteca jurídica y doctrina legal" 
+                             class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-navy-950 via-navy-950/40 to-transparent"></div>
+                        
+                        <!-- Sello institucional superpuesto sobre la imagen genérica -->
+                        <div class="absolute bottom-6 left-6 right-6 p-5 rounded-xl bg-navy-900/90 backdrop-blur-md border border-gold-500/40">
+                            <div class="flex items-center space-x-3 mb-2">
+                                <i class="fa-solid fa-award text-gold-400 text-xl"></i>
+                                <span class="font-cinzel text-sm font-bold text-gold-400 tracking-wider uppercase">Solidez Institucional</span>
+                            </div>
+                            <p class="text-xs sm:text-sm text-slate-200 leading-relaxed">
+                                Ejercicio profesional inscrito en el <strong>Inpreabogado</strong>, fundamentado en el criterio judicial, el orden estratégico y la ética innegociable.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Columna de Argumentos y Trayectoria -->
+                <div class="lg:col-span-7 space-y-6 reveal">
+                    <span class="text-xs font-bold tracking-[0.28em] text-gold-600 uppercase">Por Qué Confiar Su Caso</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-900 leading-tight">
+                        Criterio judicial, disciplina naval y prevención de riesgos patrimoniales
+                    </h2>
+                    <p class="text-slate-600 text-base leading-relaxed">
+                        Un trámite legal exitoso no depende de improvisaciones ni de atajos informales, sino de conocer a fondo la norma y anticipar los criterios de registradores, notarios y tribunales antes de presentar un solo folio.
+                    </p>
+
+                    <!-- Pilares de Trayectoria -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 pt-2">
+                        <div class="p-5 rounded-xl bg-slate-50 border border-slate-200/90 hover:border-gold-500/50 transition-colors">
+                            <div class="w-10 h-10 rounded-lg bg-navy-900 text-gold-400 flex items-center justify-center mb-3">
+                                <i class="fa-solid fa-gavel"></i>
+                            </div>
+                            <h3 class="font-serif text-lg font-bold text-navy-900">14 Años como Juez Militar</h3>
+                            <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">
+                                Experiencia directa en funciones de <strong>Control, Juicio y Ejecución de Sentencias</strong>, aportando dominio procesal y estricto apego al debido proceso.
+                            </p>
+                        </div>
+
+                        <div class="p-5 rounded-xl bg-slate-50 border border-slate-200/90 hover:border-gold-500/50 transition-colors">
+                            <div class="w-10 h-10 rounded-lg bg-navy-900 text-gold-400 flex items-center justify-center mb-3">
+                                <i class="fa-solid fa-compass"></i>
+                            </div>
+                            <h3 class="font-serif text-lg font-bold text-navy-900">Formación Naval</h3>
+                            <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">
+                                Trayectoria forjada bajo principios de disciplina, planificación rigurosa, lealtad institucional y cumplimiento exacto de cada compromiso.
+                            </p>
+                        </div>
+
+                        <div class="p-5 rounded-xl bg-slate-50 border border-slate-200/90 hover:border-gold-500/50 transition-colors">
+                            <div class="w-10 h-10 rounded-lg bg-navy-900 text-gold-400 flex items-center justify-center mb-3">
+                                <i class="fa-solid fa-magnifying-glass-chart"></i>
+                            </div>
+                            <h3 class="font-serif text-lg font-bold text-navy-900">Prevención de Fraudes</h3>
+                            <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">
+                                Especialización en investigaciones corporativas internas y detección temprana de irregularidades documentales o riesgos patrimoniales.
+                            </p>
+                        </div>
+
+                        <div class="p-5 rounded-xl bg-slate-50 border border-slate-200/90 hover:border-gold-500/50 transition-colors">
+                            <div class="w-10 h-10 rounded-lg bg-navy-900 text-gold-400 flex items-center justify-center mb-3">
+                                <i class="fa-solid fa-user-shield"></i>
+                            </div>
+                            <h3 class="font-serif text-lg font-bold text-navy-900">Trato Directo y Ético</h3>
+                            <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">
+                                Sin intermediarios ni gestores. Usted habla directamente con el abogado responsable de su caso, bajo estricta confidencialidad profesional.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         5. CÓMO TRABAJAMOS (MODALIDAD DE ATENCIÓN PRESENCIAL Y VIRTUAL)
+    ====================================================================== -->
+    <section id="modalidad" class="py-20 lg:py-28 bg-navy-900 text-white relative overflow-hidden">
+        <!-- Detalle decorativo sutil -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                <span class="text-xs font-bold tracking-[0.28em] text-gold-400 uppercase">Metodología de Trabajo</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mt-2">
+                    Atención Presencial y Virtual sin Fronteras
+                </h2>
+                <div class="w-20 h-1 bg-gold-500 mx-auto my-5 rounded-full"></div>
+                <p class="text-slate-300 text-base sm:text-lg">
+                    Un esquema híbrido diseñado para resolver asuntos legales tanto en Caracas como para venezolanos residenciados en el exterior.
+                </p>
+            </div>
+
+            <!-- 3 Pasos del Proceso -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-14">
+                <!-- Paso 1 -->
+                <div class="reveal bg-navy-800/80 border border-gold-500/25 rounded-2xl p-8 relative">
+                    <span class="font-cinzel text-4xl font-bold text-gold-500/25 absolute top-6 right-7">01</span>
+                    <div class="w-12 h-12 rounded-xl bg-gold-500/15 border border-gold-500/40 text-gold-400 flex items-center justify-center text-xl mb-5">
+                        <i class="fa-solid fa-folder-open"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-white mb-3">Diagnóstico Documental Previo</h3>
+                    <p class="text-sm text-slate-300 leading-relaxed">
+                        Revisamos los antecedentes y recaudos disponibles (de forma digital o en reunión presencial) para verificar la viabilidad jurídica real y detectar cualquier traba registral o fiscal antes de iniciar.
+                    </p>
+                </div>
+
+                <!-- Paso 2 -->
+                <div class="reveal bg-navy-800/80 border border-gold-500/25 rounded-2xl p-8 relative">
+                    <span class="font-cinzel text-4xl font-bold text-gold-500/25 absolute top-6 right-7">02</span>
+                    <div class="w-12 h-12 rounded-xl bg-gold-500/15 border border-gold-500/40 text-gold-400 flex items-center justify-center text-xl mb-5">
+                        <i class="fa-solid fa-file-invoice-dollar"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-white mb-3">Ruta Jurídica y Cotización Clara</h3>
+                    <p class="text-sm text-slate-300 leading-relaxed">
+                        Le presentamos un plan de acción estructurado por etapas junto con una cotización directa y transparente de honorarios y aranceles estimados, sin sorpresas ni cobros ocultos.
+                    </p>
+                </div>
+
+                <!-- Paso 3 -->
+                <div class="reveal bg-navy-800/80 border border-gold-500/25 rounded-2xl p-8 relative">
+                    <span class="font-cinzel text-4xl font-bold text-gold-500/25 absolute top-6 right-7">03</span>
+                    <div class="w-12 h-12 rounded-xl bg-gold-500/15 border border-gold-500/40 text-gold-400 flex items-center justify-center text-xl mb-5">
+                        <i class="fa-solid fa-landmark"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-white mb-3">Ejecución y Reporte Paso a Paso</h3>
+                    <p class="text-sm text-slate-300 leading-relaxed">
+                        Gestionamos presencialmente ante registros, notarías, tribunales y entes públicos en Caracas, manteniéndole informado continuamente por WhatsApp, correo o videollamada hasta la entrega final.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Banner inferior sobre modalidades -->
+            <div class="reveal rounded-2xl bg-navy-950/80 border border-gold-500/30 p-6 sm:p-8 flex flex-col lg:flex-row items-center justify-between gap-6">
+                <div class="flex items-start space-x-4">
+                    <div class="w-12 h-12 rounded-full gold-medal flex items-center justify-center text-navy-950 text-xl shrink-0 mt-1">
+                        <i class="fa-solid fa-video"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-serif text-lg sm:text-xl font-bold text-white">Modalidad Híbrida: Presencial en Caracas y Virtual Global</h4>
+                        <p class="text-sm text-slate-300 mt-1 max-w-2xl">
+                            Coordinamos reuniones previa cita en espacios ejecutivos, oficinas corporativas o sedes registrales/notariales en Caracas, así como consultas por videollamada para clientes en cualquier ciudad o país.
+                        </p>
+                    </div>
+                </div>
+                <a href="#contacto" class="w-full lg:w-auto shrink-0 inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-gold-500 text-navy-950 font-bold text-sm hover:bg-gold-400 transition-colors">
+                    Coordinar Modalidad
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         6. FORMULARIO DE CONTACTO DIRECTO + WHATSAPP
+    ====================================================================== -->
+    <section id="contacto" class="py-20 lg:py-28 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+                
+                <!-- Columna Información Directa -->
+                <div class="lg:col-span-5 space-y-8 reveal">
+                    <div>
+                        <span class="text-xs font-bold tracking-[0.28em] text-gold-600 uppercase">Contacto Directo</span>
+                        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-900 mt-2">
+                            Inicie su consulta legal hoy mismo
+                        </h2>
+                        <p class="text-slate-600 mt-4 leading-relaxed">
+                            Complete el formulario con los datos esenciales de su requerimiento. Al enviarlo, se generará automáticamente su solicitud lista para ser atendida vía WhatsApp o correo electrónico.
+                        </p>
+                    </div>
+
+                    <div class="space-y-5">
+                        <div class="flex items-start">
+                            <div class="w-11 h-11 rounded-xl bg-navy-900 text-gold-400 flex items-center justify-center shrink-0">
+                                <i class="fa-brands fa-whatsapp text-xl"></i>
+                            </div>
+                            <div class="ml-4">
+                                <p class="text-xs font-semibold uppercase tracking-wider text-slate-400">WhatsApp Directo</p>
+                                <a href="https://wa.me/584262048018" target="_blank" rel="noopener noreferrer" class="text-base font-bold text-navy-900 hover:text-gold-600 transition-colors">
+                                    +58 426-2048018
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start">
+                            <div class="w-11 h-11 rounded-xl bg-navy-900 text-gold-400 flex items-center justify-center shrink-0">
+                                <i class="fa-regular fa-envelope text-lg"></i>
+                            </div>
+                            <div class="ml-4">
+                                <p class="text-xs font-semibold uppercase tracking-wider text-slate-400">Correo Electrónico</p>
+                                <a href="mailto:nogueraseco@gmail.com" class="text-base font-bold text-navy-900 hover:text-gold-600 transition-colors">
+                                    nogueraseco@gmail.com
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start">
+                            <div class="w-11 h-11 rounded-xl bg-navy-900 text-gold-400 flex items-center justify-center shrink-0">
+                                <i class="fa-regular fa-clock text-lg"></i>
+                            </div>
+                            <div class="ml-4">
+                                <p class="text-xs font-semibold uppercase tracking-wider text-slate-400">Horario de Atención</p>
+                                <p class="text-base font-semibold text-navy-900">Lunes a sábado · 8:00 a.m. a 6:00 p.m.</p>
+                                <p class="text-xs text-slate-500">Atención prioritaria de urgencias penales</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start">
+                            <div class="w-11 h-11 rounded-xl bg-navy-900 text-gold-400 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-credit-card text-lg"></i>
+                            </div>
+                            <div class="ml-4">
+                                <p class="text-xs font-semibold uppercase tracking-wider text-slate-400">Facilidades de Pago</p>
+                                <p class="text-sm text-slate-700 font-medium">Efectivo ($), Zelle, Transferencias Internacionales, Transferencias Nacionales y Pago Móvil (BCV).</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Columna Formulario Interactivo -->
+                <div class="lg:col-span-7 reveal">
+                    <div class="bg-white rounded-2xl p-6 sm:p-10 border border-slate-200 shadow-xl">
+                        <form id="consulta-form" class="space-y-5">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="nombre" class="block text-sm font-semibold text-navy-900 mb-1.5">Nombre y Apellido *</label>
+                                    <input type="text" id="nombre" required placeholder="Ej. Alejandro Rivas"
+                                           class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-300 text-slate-800 focus:outline-none focus:border-gold-500 focus:bg-white focus:ring-2 focus:ring-gold-500/20">
+                                </div>
+
+                                <div>
+                                    <label for="telefono" class="block text-sm font-semibold text-navy-900 mb-1.5">Teléfono / WhatsApp *</label>
+                                    <input type="tel" id="telefono" required placeholder="Ej. +58 414-0000000"
+                                           class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-300 text-slate-800 focus:outline-none focus:border-gold-500 focus:bg-white focus:ring-2 focus:ring-gold-500/20">
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="servicio" class="block text-sm font-semibold text-navy-900 mb-1.5">Área Legal *</label>
+                                    <select id="servicio" required
+                                            class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-300 text-slate-800 focus:outline-none focus:border-gold-500 focus:bg-white focus:ring-2 focus:ring-gold-500/20">
+                                        <option value="Saneamiento Legal Inmobiliario y Arrendamiento">Saneamiento Legal Inmobiliario y Arrendamiento</option>
+                                        <option value="Derecho Civil y Mercantil">Derecho Civil y Mercantil</option>
+                                        <option value="Derecho Sucesoral, Familia y Menores">Derecho Sucesoral, Familia y Menores</option>
+                                        <option value="Defensa Penal, Penal Militar y Prevención de Fraudes">Defensa Penal, Penal Militar y Prevención de Fraudes</option>
+                                        <option value="Poderes, Apostillas y Trámites para Venezolanos en el Exterior">Poderes, Apostillas y Trámites para Venezolanos en el Exterior</option>
+                                    </select>
+                                </div>
+
+                                <div>
+                                    <label for="modalidad-select" class="block text-sm font-semibold text-navy-900 mb-1.5">Modalidad de Atención *</label>
+                                    <select id="modalidad-select" required
+                                            class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-300 text-slate-800 focus:outline-none focus:border-gold-500 focus:bg-white focus:ring-2 focus:ring-gold-500/20">
+                                        <option value="Presencial en Caracas">Presencial en Caracas</option>
+                                        <option value="Virtual (Videollamada / Exterior)">Virtual (Videollamada / Exterior)</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="mensaje" class="block text-sm font-semibold text-navy-900 mb-1.5">Resumen del Caso *</label>
+                                <textarea id="mensaje" rows="4" required placeholder="Explique brevemente su situación legal, trámite o documento que requiere gestionar..."
+                                          class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-300 text-slate-800 focus:outline-none focus:border-gold-500 focus:bg-white focus:ring-2 focus:ring-gold-500/20"></textarea>
+                            </div>
+
+                            <!-- Alerta de validación integrada en UI -->
+                            <div id="form-feedback" class="hidden p-3.5 rounded-xl text-sm font-medium"></div>
+
+                            <!-- Botones de Envío -->
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+                                <button type="button" id="btn-whatsapp"
+                                        class="w-full py-4 px-6 rounded-xl bg-navy-900 text-gold-400 font-bold text-sm sm:text-base hover:bg-navy-800 transition-all shadow-md flex items-center justify-center border border-gold-500/40">
+                                    <i class="fa-brands fa-whatsapp text-xl mr-2 text-emerald-400"></i>
+                                    Enviar por WhatsApp
+                                </button>
+
+                                <button type="button" id="btn-correo"
+                                        class="w-full py-4 px-6 rounded-xl bg-gradient-to-r from-gold-400 to-gold-500 text-navy-950 font-bold text-sm sm:text-base hover:brightness-110 transition-all shadow-md flex items-center justify-center">
+                                    <i class="fa-regular fa-paper-plane mr-2"></i>
+                                    Enviar por Correo
+                                </button>
+                            </div>
+
+                            <p class="text-xs text-slate-500 text-center pt-1">
+                                <i class="fa-solid fa-lock mr-1 text-gold-600"></i>
+                                Información tratada bajo estricta confidencialidad y secreto profesional.
+                            </p>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         7. FOOTER (LOGO EN + DATOS DE CONTACTO + AVISO DE ÉTICA PROFESIONAL)
+    ====================================================================== -->
+    <footer class="bg-navy-950 text-slate-300 border-t border-gold-500/25">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-10 border-b border-slate-800/80">
+                
+                <!-- Columna Logo EN -->
+                <div class="md:col-span-5 space-y-4">
+                    <div class="flex items-center space-x-3.5">
+                        <div class="w-12 h-12 shrink-0">
+                            <svg viewBox="0 0 120 120" class="w-full h-full">
+                                <circle cx="60" cy="60" r="52" fill="none" stroke="#c9a45c" stroke-width="0.9" stroke-opacity="0.35"/>
+                                <polygon points="60,4 65,54 116,60 65,66 60,116 55,66 4,60 55,54" fill="#c9a45c" fill-opacity="0.24"/>
+                                <polygon points="22,22 60,55 98,22 65,60 98,98 60,65 22,98 55,60" fill="#c9a45c" fill-opacity="0.16"/>
+                                <text x="60" y="75" text-anchor="middle" font-family="'Cinzel', serif" font-weight="700" font-size="48" fill="url(#enGoldBevel)" letter-spacing="-3">EN</text>
+                            </svg>
+                        </div>
+                        <div>
+                            <p class="font-cinzel text-lg font-bold gold-gradient-text leading-none">EFRÉN NOGUERA</p>
+                            <p class="font-cinzel text-[11px] tracking-[0.32em] text-gold-400 uppercase mt-1">ABOGADO</p>
+                        </div>
+                    </div>
+                    <p class="text-sm text-slate-400 leading-relaxed max-w-sm">
+                        Seguridad jurídica con criterio y trayectoria. Asesoría y asistencia legal especializada en Caracas, Distrito Capital, y atención integral para venezolanos en el exterior.
+                    </p>
+                </div>
+
+                <!-- Columna Enlaces -->
+                <div class="md:col-span-3">
+                    <h4 class="font-cinzel text-sm font-bold text-gold-400 uppercase tracking-wider mb-4">Secciones</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#inicio" class="hover:text-gold-400 transition-colors">Inicio</a></li>
+                        <li><a href="#areas" class="hover:text-gold-400 transition-colors">Áreas de Práctica</a></li>
+                        <li><a href="#trayectoria" class="hover:text-gold-400 transition-colors">Trayectoria y Criterio</a></li>
+                        <li><a href="#modalidad" class="hover:text-gold-400 transition-colors">Modalidad de Atención</a></li>
+                        <li><a href="#contacto" class="hover:text-gold-400 transition-colors">Agendar Consulta</a></li>
+                    </ul>
+                </div>
+
+                <!-- Columna Contacto y Redes -->
+                <div class="md:col-span-4">
+                    <h4 class="font-cinzel text-sm font-bold text-gold-400 uppercase tracking-wider mb-4">Contacto Directo</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li>
+                            <a href="https://wa.me/584262048018" target="_blank" rel="noopener noreferrer" class="inline-flex items-center hover:text-gold-400 transition-colors">
+                                <i class="fa-brands fa-whatsapp w-5 text-gold-400"></i> +58 426-2048018
+                            </a>
+                        </li>
+                        <li>
+                            <a href="mailto:nogueraseco@gmail.com" class="inline-flex items-center hover:text-gold-400 transition-colors">
+                                <i class="fa-regular fa-envelope w-5 text-gold-400"></i> nogueraseco@gmail.com
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://instagram.com/eins3041" target="_blank" rel="noopener noreferrer" class="inline-flex items-center hover:text-gold-400 transition-colors">
+                                <i class="fa-brands fa-instagram w-5 text-gold-400"></i> @eins3041
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.linkedin.com/in/efren-nogueraseco" target="_blank" rel="noopener noreferrer" class="inline-flex items-center hover:text-gold-400 transition-colors">
+                                <i class="fa-brands fa-linkedin-in w-5 text-gold-400"></i> linkedin.com/in/efren-nogueraseco
+                            </a>
+                        </li>
+                        <li class="pt-1 text-xs text-slate-400 flex items-start">
+                            <i class="fa-regular fa-clock w-5 text-gold-400 mt-0.5"></i>
+                            <span>Lunes a sábado, 8:00 a.m. a 6:00 p.m. (Urgencias penales 24/7)</span>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- Pie Legal y Ética Profesional -->
+            <div class="pt-8 flex flex-col lg:flex-row justify-between items-center gap-4 text-xs text-slate-500">
+                <p>
+                    &copy; <span id="current-year"></span> Efrén Isrrael Noguera Seco · Abogado. Todos los derechos reservados.
+                </p>
+                <p class="text-center lg:text-right max-w-2xl">
+                    Aviso de Ética Profesional: El contenido de este portal tiene fines estrictamente informativos conforme a la Ley de Abogados y el Código de Ética Profesional del Abogado Venezolano (Inpreabogado), y no constituye relación abogado-cliente hasta la evaluación formal del caso.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- =====================================================================
+         8. BOTÓN FLOTANTE DE WHATSAPP
+    ====================================================================== -->
+    <a href="https://wa.me/584262048018?text=Hola%20Dr.%20Efr%C3%A9n%20Noguera%2C%20visito%20su%20p%C3%A1gina%20web%20y%20deseo%20agendar%20una%20consulta%20legal." 
+       target="_blank" rel="noopener noreferrer"
+       aria-label="Contactar por WhatsApp"
+       class="fixed bottom-6 right-6 z-40 w-14 h-14 rounded-full bg-emerald-600 text-white shadow-2xl hover:bg-emerald-500 hover:scale-105 transition-all flex items-center justify-center border-2 border-gold-400/50">
+        <i class="fa-brands fa-whatsapp text-3xl"></i>
+    </a>
+
+    <!-- =====================================================================
+         JAVASCRIPT (MENÚ MÓVIL, ANIMACIONES SCROLL Y FORMULARIO INTERACTIVO)
+    ====================================================================== -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // 1. Año dinámico en el footer
+            document.getElementById('current-year').textContent = new Date().getFullYear();
+
+            // 2. Menú móvil responsivo
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const menuIcon = document.getElementById('menu-icon');
+            const mobileLinks = document.querySelectorAll('.mobile-link');
+
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+                menuIcon.classList.toggle('fa-bars');
+                menuIcon.classList.toggle('fa-xmark');
+            });
+
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                    menuIcon.classList.add('fa-bars');
+                    menuIcon.classList.remove('fa-xmark');
+                });
+            });
+
+            // 3. Animación suave de aparición al hacer scroll
+            const reveals = document.querySelectorAll('.reveal');
+            const revealObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                    }
+                });
+            }, { threshold: 0.12 });
+
+            reveals.forEach(el => revealObserver.observe(el));
+
+            // 4. Formulario interactivo conectado a WhatsApp y Correo
+            const btnWhatsapp = document.getElementById('btn-whatsapp');
+            const btnCorreo = document.getElementById('btn-correo');
+            const feedbackBox = document.getElementById('form-feedback');
+
+            function mostrarFeedback(mensaje, esError) {
+                feedbackBox.textContent = mensaje;
+                feedbackBox.classList.remove('hidden', 'bg-red-100', 'text-red-800', 'bg-emerald-100', 'text-emerald-900');
+                feedbackBox.classList.add(esError ? 'bg-red-100' : 'bg-emerald-100', esError ? 'text-red-800' : 'text-emerald-900');
+            }
+
+            function validarYObtenerDatos() {
+                const nombre = document.getElementById('nombre').value.trim();
+                const telefono = document.getElementById('telefono').value.trim();
+                const servicio = document.getElementById('servicio').value;
+                const modalidad = document.getElementById('modalidad-select').value;
+                const mensaje = document.getElementById('mensaje').value.trim();
+
+                if (!nombre || !telefono || !mensaje) {
+                    mostrarFeedback('Por favor complete su nombre, teléfono de contacto y un breve resumen del caso.', true);
+                    return null;
+                }
+                return { nombre, telefono, servicio, modalidad, mensaje };
+            }
+
+            btnWhatsapp.addEventListener('click', () => {
+                const datos = validarYObtenerDatos();
+                if (!datos) return;
+
+                const texto = 
+                    `Hola Dr. Efrén Noguera, solicito una consulta legal desde su página web:%0A%0A` +
+                    `*Nombre:* ${encodeURIComponent(datos.nombre)}%0A` +
+                    `*Teléfono:* ${encodeURIComponent(datos.telefono)}%0A` +
+                    `*Área Legal:* ${encodeURIComponent(datos.servicio)}%0A` +
+                    `*Modalidad:* ${encodeURIComponent(datos.modalidad)}%0A` +
+                    `*Resumen del caso:* ${encodeURIComponent(datos.mensaje)}`;
+
+                mostrarFeedback('Redirigiendo a WhatsApp con los datos de su consulta...', false);
+                window.open(`https://wa.me/584262048018?text=${texto}`, '_blank', 'noopener,noreferrer');
+            });
+
+            btnCorreo.addEventListener('click', () => {
+                const datos = validarYObtenerDatos();
+                if (!datos) return;
+
+                const asunto = encodeURIComponent(`Consulta Legal Web - ${datos.servicio} (${datos.nombre})`);
+                const cuerpo = encodeURIComponent(
+                    `Estimado Dr. Efrén Isrrael Noguera Seco,\n\n` +
+                    `Solicito atención jurídica con los siguientes datos:\n\n` +
+                    `- Nombre y Apellido: ${datos.nombre}\n` +
+                    `- Teléfono / WhatsApp: ${datos.telefono}\n` +
+                    `- Área Legal: ${datos.servicio}\n` +
+                    `- Modalidad de Atención: ${datos.modalidad}\n\n` +
+                    `Resumen del caso:\n${datos.mensaje}\n\n` +
+                    `Quedo atento a su respuesta.`
+                );
+
+                mostrarFeedback('Abriendo su aplicación de correo electrónico...', false);
+                window.location.href = `mailto:nogueraseco@gmail.com?subject=${asunto}&body=${cuerpo}`;
+            });
+        });
+
+        // Preseleccionar área legal al pulsar en cualquiera de las tarjetas de servicios
+        function seleccionarServicio(area) {
+            const select = document.getElementById('servicio');
+            if (select) {
+                select.value = area;
+            }
+        }
+    </script>
+</body>
+</html>
